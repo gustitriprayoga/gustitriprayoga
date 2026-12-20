@@ -1,20 +1,20 @@
 {
   "login": "gustitriprayoga",
-  "fetchedAt": "2026-12-20T03:25:21.909Z",
+  "fetchedAt": "2026-12-20T03:28:04.857Z",
   "createdAt": "2021-10-04T19:10:51Z",
   "followers": 6,
   "following": 3,
   "allTime": {
-    "contributions": 892,
-    "commits": 1032,
+    "contributions": 893,
+    "commits": 1033,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 309,
-    "commits": 295,
+    "contributions": 310,
+    "commits": 296,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
@@ -666,11 +666,11 @@
       },
       {
         "date": "2026-05-31",
-        "contributionCount": 1
+        "contributionCount": 2
       },
       {
         "date": "2026-06-01",
-        "contributionCount": 1
+        "contributionCount": 0
       },
       {
         "date": "2026-06-02",
@@ -710,11 +710,11 @@
       },
       {
         "date": "2026-06-11",
-        "contributionCount": 0
+        "contributionCount": 1
       },
       {
         "date": "2026-06-12",
-        "contributionCount": 3
+        "contributionCount": 2
       },
       {
         "date": "2026-06-13",
@@ -1402,11 +1402,11 @@
       },
       {
         "date": "2026-12-01",
-        "contributionCount": 0
+        "contributionCount": 1
       },
       {
         "date": "2026-12-02",
-        "contributionCount": 5
+        "contributionCount": 4
       },
       {
         "date": "2026-12-03",
@@ -1454,11 +1454,11 @@
       },
       {
         "date": "2026-12-14",
-        "contributionCount": 0
+        "contributionCount": 1
       },
       {
         "date": "2026-12-15",
-        "contributionCount": 2
+        "contributionCount": 1
       },
       {
         "date": "2026-12-16",
@@ -1478,7 +1478,7 @@
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 0
+        "contributionCount": 1
       }
     ],
     "languageWeights": [
@@ -1968,6 +1968,22 @@
       {
         "weight": 1,
         "primary": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "edges": [
+          {
+            "size": 43661,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "primary": {
           "name": "Rust",
           "color": "#dea584"
         },
@@ -2012,16 +2028,16 @@
     ]
   },
   "repos": {
-    "total": 175,
+    "total": 43,
     "public": 43,
-    "private": 132,
+    "private": 0,
     "stars": 25,
     "forks": 19,
     "publicLanguages": [
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "size": 35385722
+        "size": 35429383
       },
       {
         "name": "PHP",
@@ -2168,7 +2184,7 @@
     },
     {
       "year": 2026,
-      "count": 303
+      "count": 304
     }
   ],
   "projects": {
