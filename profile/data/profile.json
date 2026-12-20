@@ -1,0 +1,116 @@
+{
+  "name": "Gusti Tri Prayoga",
+  "handle": "gustitriprayoga",
+  "headline": "Fullstack Developer · Laravel, Next.js, Go, Rust & Kotlin",
+  "tagline": "Building web platforms, Android apps and automation tools from Riau, Indonesia.",
+  "location": "Bangkinang Kota, Kampar, Riau, Indonesia",
+  "availability": "Open for freelance",
+  "current": {
+    "role": "IT Support"
+  },
+  "experience": [
+    {
+      "role": "IT Support",
+      "company": null,
+      "start": null,
+      "end": null,
+      "note": "Current"
+    },
+    {
+      "role": "Universitas Pahlawan Tuanku Tambusai",
+      "company": null,
+      "start": null,
+      "end": null,
+      "note": "4+ years"
+    }
+  ],
+  "education": [
+    {
+      "degree": "S1 Teknik Informatika",
+      "school": "Universitas Pahlawan Tuanku Tambusai",
+      "year": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Junior Web Development",
+      "issuer": null,
+      "year": null
+    }
+  ],
+  "projects": [
+    {
+      "name": "Muse Multi",
+      "description": "Private Android multi-profile WebView container for muse.ai.",
+      "stack": ["Kotlin", "Jetpack Compose"],
+      "repo": "gustitriprayoga/muse-multi",
+      "url": null
+    },
+    {
+      "name": "UP Sistem HR",
+      "description": "HR management system built with Laravel and Blade.",
+      "stack": ["Laravel", "PHP", "MySQL"],
+      "repo": "gustitriprayoga/up-sistem-hr",
+      "url": null
+    },
+    {
+      "name": "Food & Table Ordering",
+      "description": "Restaurant ordering and table management system.",
+      "stack": ["PHP", "MySQL"],
+      "repo": "gustitriprayoga/sistem-food-and-tabel-ordering",
+      "url": null
+    },
+    {
+      "name": "Stok Barang Niskala",
+      "description": "Inventory and stock management system.",
+      "stack": ["PHP", "MySQL"],
+      "repo": "gustitriprayoga/sistem-stok-barang-niskala",
+      "url": null
+    },
+    {
+      "name": "Sistem LBH UP",
+      "description": "Legal aid office management system built with Laravel.",
+      "stack": ["Laravel", "Blade"],
+      "repo": "gustitriprayoga/sistem-lbh-up",
+      "url": null
+    },
+    {
+      "name": "Tia Verse",
+      "description": "Next.js web platform with an interactive front end.",
+      "stack": ["Next.js", "JavaScript"],
+      "repo": "gustitriprayoga/web-tia-verse",
+      "url": null
+    }
+  ],
+  "projects_auto": {
+    "enabled": false,
+    "limit": 4,
+    "exclude": ["gustitriprayoga"]
+  },
+  "skills": {
+    "frameworks": ["Laravel", "Next.js", "Go", "Rust", "Kotlin"],
+    "languages": ["PHP", "TypeScript", "JavaScript", "Python", "Lua"],
+    "databases": ["MySQL", "PostgreSQL"],
+    "tools": ["Git", "Linux", "Docker"]
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/gustitriprayoga",
+      "icon": "github",
+      "handle": "@gustitriprayoga"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:gustitriprayoga18@gmail.com",
+      "icon": "email",
+      "handle": "gustitriprayoga18@gmail.com"
+    }
+  ],
+  "email": "gustitriprayoga18@gmail.com",
+  "website": null,
+  "now": "Shipping Laravel systems and the Muse Multi Android app.",
+  "oss": {
+    "exclude": []
+  }
+}

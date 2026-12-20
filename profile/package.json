@@ -1,0 +1,11 @@
+{
+  "name": "gustitriprayoga-profile",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "generate": "node src/index.mjs",
+    "offline": "node src/index.mjs --offline",
+    "test": "node --test test/selfcheck.test.mjs"
+  }
+}
