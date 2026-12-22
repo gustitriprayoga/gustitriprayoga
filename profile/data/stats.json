@@ -1,29 +1,25 @@
 {
   "login": "gustitriprayoga",
-  "fetchedAt": "2026-12-21T07:56:08.870Z",
+  "fetchedAt": "2026-12-22T07:59:45.280Z",
   "createdAt": "2021-10-04T19:10:51Z",
   "followers": 6,
   "following": 3,
   "allTime": {
     "contributions": 893,
-    "commits": 1033,
+    "commits": 1032,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 310,
-    "commits": 296,
+    "contributions": 309,
+    "commits": 295,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-21",
-        "contributionCount": 1
-      },
       {
         "date": "2025-12-22",
         "contributionCount": 1
@@ -1483,6 +1479,10 @@
       {
         "date": "2026-12-21",
         "contributionCount": 0
+      },
+      {
+        "date": "2026-12-22",
+        "contributionCount": 0
       }
     ],
     "languageWeights": [
@@ -1621,7 +1621,7 @@
         ]
       },
       {
-        "weight": 19,
+        "weight": 18,
         "primary": {
           "name": "PHP",
           "color": "#4F5D95"
@@ -2035,7 +2035,7 @@
     "total": 43,
     "public": 43,
     "private": 0,
-    "stars": 25,
+    "stars": 28,
     "forks": 20,
     "publicLanguages": [
       {
@@ -2193,7 +2193,7 @@
   ],
   "projects": {
     "gustitriprayoga/muse-multi": {
-      "stars": 24,
+      "stars": 27,
       "forks": 18,
       "language": "Kotlin",
       "pushedAt": "2026-12-03T09:50:18Z"
