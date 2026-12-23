@@ -1,29 +1,25 @@
 {
   "login": "gustitriprayoga",
-  "fetchedAt": "2026-12-22T07:59:45.280Z",
+  "fetchedAt": "2026-12-23T07:53:40.563Z",
   "createdAt": "2021-10-04T19:10:51Z",
   "followers": 6,
   "following": 3,
   "allTime": {
     "contributions": 893,
-    "commits": 1032,
+    "commits": 1031,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 309,
-    "commits": 295,
+    "contributions": 308,
+    "commits": 294,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-22",
-        "contributionCount": 1
-      },
       {
         "date": "2025-12-23",
         "contributionCount": 1
@@ -1483,6 +1479,10 @@
       {
         "date": "2026-12-22",
         "contributionCount": 0
+      },
+      {
+        "date": "2026-12-23",
+        "contributionCount": 0
       }
     ],
     "languageWeights": [
@@ -1621,43 +1621,6 @@
         ]
       },
       {
-        "weight": 18,
-        "primary": {
-          "name": "PHP",
-          "color": "#4F5D95"
-        },
-        "edges": [
-          {
-            "size": 181127,
-            "node": {
-              "name": "PHP",
-              "color": "#4F5D95"
-            }
-          },
-          {
-            "size": 60113,
-            "node": {
-              "name": "Blade",
-              "color": "#f7523f"
-            }
-          },
-          {
-            "size": 788,
-            "node": {
-              "name": "JavaScript",
-              "color": "#f1e05a"
-            }
-          },
-          {
-            "size": 79,
-            "node": {
-              "name": "CSS",
-              "color": "#663399"
-            }
-          }
-        ]
-      },
-      {
         "weight": 17,
         "primary": {
           "name": "Jupyter Notebook",
@@ -1697,6 +1660,43 @@
             "node": {
               "name": "HTML",
               "color": "#e34c26"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 17,
+        "primary": {
+          "name": "PHP",
+          "color": "#4F5D95"
+        },
+        "edges": [
+          {
+            "size": 181127,
+            "node": {
+              "name": "PHP",
+              "color": "#4F5D95"
+            }
+          },
+          {
+            "size": 60113,
+            "node": {
+              "name": "Blade",
+              "color": "#f7523f"
+            }
+          },
+          {
+            "size": 788,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 79,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
             }
           }
         ]
