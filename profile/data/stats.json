@@ -1,29 +1,25 @@
 {
   "login": "gustitriprayoga",
-  "fetchedAt": "2026-12-23T07:53:40.563Z",
+  "fetchedAt": "2026-12-24T07:55:26.604Z",
   "createdAt": "2021-10-04T19:10:51Z",
   "followers": 6,
   "following": 3,
   "allTime": {
     "contributions": 893,
-    "commits": 1031,
+    "commits": 1030,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 308,
-    "commits": 294,
+    "contributions": 307,
+    "commits": 293,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-23",
-        "contributionCount": 1
-      },
       {
         "date": "2025-12-24",
         "contributionCount": 0
@@ -1483,6 +1479,10 @@
       {
         "date": "2026-12-23",
         "contributionCount": 0
+      },
+      {
+        "date": "2026-12-24",
+        "contributionCount": 0
       }
     ],
     "languageWeights": [
@@ -1903,36 +1903,6 @@
         ]
       },
       {
-        "weight": 3,
-        "primary": {
-          "name": "PHP",
-          "color": "#4F5D95"
-        },
-        "edges": [
-          {
-            "size": 195787,
-            "node": {
-              "name": "PHP",
-              "color": "#4F5D95"
-            }
-          },
-          {
-            "size": 29910,
-            "node": {
-              "name": "Blade",
-              "color": "#f7523f"
-            }
-          },
-          {
-            "size": 285,
-            "node": {
-              "name": "JavaScript",
-              "color": "#f1e05a"
-            }
-          }
-        ]
-      },
-      {
         "weight": 2,
         "primary": {
           "name": "PHP",
@@ -1965,6 +1935,36 @@
             "node": {
               "name": "CSS",
               "color": "#663399"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 2,
+        "primary": {
+          "name": "PHP",
+          "color": "#4F5D95"
+        },
+        "edges": [
+          {
+            "size": 195787,
+            "node": {
+              "name": "PHP",
+              "color": "#4F5D95"
+            }
+          },
+          {
+            "size": 29910,
+            "node": {
+              "name": "Blade",
+              "color": "#f7523f"
+            }
+          },
+          {
+            "size": 285,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
             }
           }
         ]
