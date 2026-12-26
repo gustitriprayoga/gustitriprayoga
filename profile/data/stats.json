@@ -1,29 +1,25 @@
 {
   "login": "gustitriprayoga",
-  "fetchedAt": "2026-12-25T08:09:20.837Z",
+  "fetchedAt": "2026-12-26T07:50:28.358Z",
   "createdAt": "2021-10-04T19:10:51Z",
   "followers": 6,
   "following": 3,
   "allTime": {
-    "contributions": 893,
-    "commits": 1030,
+    "contributions": 895,
+    "commits": 1031,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 307,
-    "commits": 293,
+    "contributions": 308,
+    "commits": 294,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-25",
-        "contributionCount": 1
-      },
       {
         "date": "2025-12-26",
         "contributionCount": 0
@@ -1483,6 +1479,10 @@
       {
         "date": "2026-12-25",
         "contributionCount": 0
+      },
+      {
+        "date": "2026-12-26",
+        "contributionCount": 2
       }
     ],
     "languageWeights": [
@@ -1517,7 +1517,7 @@
         ]
       },
       {
-        "weight": 70,
+        "weight": 72,
         "primary": {
           "name": "Blade",
           "color": "#f7523f"
@@ -1940,36 +1940,6 @@
         ]
       },
       {
-        "weight": 2,
-        "primary": {
-          "name": "PHP",
-          "color": "#4F5D95"
-        },
-        "edges": [
-          {
-            "size": 195787,
-            "node": {
-              "name": "PHP",
-              "color": "#4F5D95"
-            }
-          },
-          {
-            "size": 29910,
-            "node": {
-              "name": "Blade",
-              "color": "#f7523f"
-            }
-          },
-          {
-            "size": 285,
-            "node": {
-              "name": "JavaScript",
-              "color": "#f1e05a"
-            }
-          }
-        ]
-      },
-      {
         "weight": 1,
         "primary": {
           "name": "JavaScript",
@@ -2025,6 +1995,36 @@
             "node": {
               "name": "Python",
               "color": "#3572A5"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "primary": {
+          "name": "PHP",
+          "color": "#4F5D95"
+        },
+        "edges": [
+          {
+            "size": 195787,
+            "node": {
+              "name": "PHP",
+              "color": "#4F5D95"
+            }
+          },
+          {
+            "size": 29910,
+            "node": {
+              "name": "Blade",
+              "color": "#f7523f"
+            }
+          },
+          {
+            "size": 285,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
             }
           }
         ]
@@ -2188,7 +2188,7 @@
     },
     {
       "year": 2026,
-      "count": 304
+      "count": 306
     }
   ],
   "projects": {
@@ -2202,7 +2202,7 @@
       "stars": 0,
       "forks": 0,
       "language": "Blade",
-      "pushedAt": "2026-06-07T18:28:04Z"
+      "pushedAt": "2026-12-26T07:11:01Z"
     },
     "gustitriprayoga/sistem-food-and-tabel-ordering": {
       "stars": 0,
