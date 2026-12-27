@@ -1,33 +1,25 @@
 {
   "login": "gustitriprayoga",
-  "fetchedAt": "2026-12-26T07:50:28.358Z",
+  "fetchedAt": "2026-12-27T07:49:17.651Z",
   "createdAt": "2021-10-04T19:10:51Z",
   "followers": 6,
   "following": 3,
   "allTime": {
-    "contributions": 895,
-    "commits": 1031,
+    "contributions": 897,
+    "commits": 1033,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 308,
-    "commits": 294,
+    "contributions": 310,
+    "commits": 296,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-26",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-27",
-        "contributionCount": 0
-      },
       {
         "date": "2025-12-28",
         "contributionCount": 1
@@ -1482,7 +1474,11 @@
       },
       {
         "date": "2026-12-26",
-        "contributionCount": 2
+        "contributionCount": 4
+      },
+      {
+        "date": "2026-12-27",
+        "contributionCount": 0
       }
     ],
     "languageWeights": [
@@ -1517,7 +1513,7 @@
         ]
       },
       {
-        "weight": 72,
+        "weight": 74,
         "primary": {
           "name": "Blade",
           "color": "#f7523f"
@@ -1531,7 +1527,7 @@
             }
           },
           {
-            "size": 650066,
+            "size": 651661,
             "node": {
               "name": "PHP",
               "color": "#4F5D95"
@@ -2046,7 +2042,7 @@
       {
         "name": "PHP",
         "color": "#4F5D95",
-        "size": 26233813
+        "size": 26235408
       },
       {
         "name": "CSS",
@@ -2188,7 +2184,7 @@
     },
     {
       "year": 2026,
-      "count": 306
+      "count": 308
     }
   ],
   "projects": {
@@ -2202,7 +2198,7 @@
       "stars": 0,
       "forks": 0,
       "language": "Blade",
-      "pushedAt": "2026-12-26T07:11:01Z"
+      "pushedAt": "2026-12-26T09:13:20Z"
     },
     "gustitriprayoga/sistem-food-and-tabel-ordering": {
       "stars": 0,
