@@ -1,29 +1,25 @@
 {
   "login": "gustitriprayoga",
-  "fetchedAt": "2026-12-30T08:42:10.791Z",
+  "fetchedAt": "2026-12-31T08:38:02.601Z",
   "createdAt": "2021-10-04T19:10:51Z",
   "followers": 6,
   "following": 3,
   "allTime": {
     "contributions": 897,
-    "commits": 1032,
+    "commits": 1031,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 309,
-    "commits": 295,
+    "contributions": 308,
+    "commits": 294,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-30",
-        "contributionCount": 1
-      },
       {
         "date": "2025-12-31",
         "contributionCount": 0
@@ -1483,6 +1479,10 @@
       {
         "date": "2026-12-30",
         "contributionCount": 0
+      },
+      {
+        "date": "2026-12-31",
+        "contributionCount": 0
       }
     ],
     "languageWeights": [
@@ -1995,36 +1995,6 @@
             "node": {
               "name": "Python",
               "color": "#3572A5"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "primary": {
-          "name": "PHP",
-          "color": "#4F5D95"
-        },
-        "edges": [
-          {
-            "size": 195787,
-            "node": {
-              "name": "PHP",
-              "color": "#4F5D95"
-            }
-          },
-          {
-            "size": 29910,
-            "node": {
-              "name": "Blade",
-              "color": "#f7523f"
-            }
-          },
-          {
-            "size": 285,
-            "node": {
-              "name": "JavaScript",
-              "color": "#f1e05a"
             }
           }
         ]
