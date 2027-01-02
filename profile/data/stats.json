@@ -1,29 +1,25 @@
 {
   "login": "gustitriprayoga",
-  "fetchedAt": "2027-01-01T08:55:58.212Z",
+  "fetchedAt": "2027-01-02T08:33:01.841Z",
   "createdAt": "2021-10-04T19:10:51Z",
   "followers": 6,
   "following": 3,
   "allTime": {
     "contributions": 897,
-    "commits": 1031,
+    "commits": 1030,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 308,
-    "commits": 294,
+    "contributions": 307,
+    "commits": 293,
     "prs": 1,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2026-01-01",
-        "contributionCount": 1
-      },
       {
         "date": "2026-01-02",
         "contributionCount": 1
@@ -1483,6 +1479,10 @@
       {
         "date": "2027-01-01",
         "contributionCount": 0
+      },
+      {
+        "date": "2027-01-02",
+        "contributionCount": 0
       }
     ],
     "languageWeights": [
@@ -1665,7 +1665,7 @@
         ]
       },
       {
-        "weight": 16,
+        "weight": 15,
         "primary": {
           "name": "PHP",
           "color": "#4F5D95"
